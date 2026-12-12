@@ -1,0 +1,29 @@
+{
+  "name": "ecodrop-bank-sampah",
+  "version": "1.0.0",
+  "description": "EcoDrop: Bank Sampah Digital & Optimasi Penjemputan Sampah Terpilah (Proyek Akhir Struktur Data - SDG 11 & SDG 12)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/verify.js",
+    "db:export": "node database/mysql_sync.js export",
+    "db:mysql": "node database/mysql_sync.js push-mysql"
+  },
+  "keywords": [
+    "ecodrop",
+    "bank-sampah",
+    "data-structures",
+    "sqlite",
+    "express",
+    "sdg11",
+    "sdg12"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.26.5",
+    "sql.js": "^1.17.0"
+  }
+}

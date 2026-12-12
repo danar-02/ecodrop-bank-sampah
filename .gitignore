@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# SQLite runtime database (otomatis dibuat & di-seed saat npm start)
+ecodrop.db
+ecodrop.db-wal
+ecodrop.db-shm
+
+# Environment & Logs
+.env
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
